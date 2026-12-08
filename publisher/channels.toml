@@ -1,0 +1,76 @@
+# Channel registry for the review-and-publish queue.
+# One block per channel + language. Times are Europe/Rome.
+# Posting times are starting guesses: tune them from YouTube/Instagram analytics after 3-4 weeks.
+
+[defaults]
+timezone = "Europe/Rome"
+review_lead_hours = 20        # a new video never gets a slot sooner than this, so there is time to review
+youtube_category = "26"       # Howto & Style
+made_for_kids = "no"
+
+[channels.colovani-it]
+display_name = "Colovani"
+language = "Italian"
+voice = "it-IT-DiegoNeural-Male"
+preset_dir = "channels/colovani-it"
+days = ["mon", "wed", "fri"]
+times = ["12:30"]
+accent = "#2E7D6B"            # replace with the identity colours once chosen
+text_color = "#FFFFFF"
+base_tags = ["casa sana", "umidità in casa", "muffa", "qualità aria interna", "colovani"]
+hashtags = ["#casasana", "#muffa", "#shorts"]
+footer = """Informazioni generali sulla salute della casa: per problemi gravi di muffa o umidità rivolgiti a un tecnico.
+Colovani: la casa sana, spiegata semplice."""
+youtube_integration = ""      # Postiz integration id (python publisher/publish.py --list-integrations)
+instagram_integration = ""
+youtube_mode = "postiz"       # "postiz" or "manual" (manual until the YouTube API audit is passed)
+
+[channels.elikin-it]
+display_name = "Elikin"
+language = "Italian"
+voice = "it-IT-IsabellaNeural-Female"
+preset_dir = "channels/animali-it"
+days = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+times = ["18:30"]
+accent = "#F2A541"
+text_color = "#1B1B1B"
+base_tags = ["cani", "gatti", "consigli cani", "consigli gatti", "elikin"]
+hashtags = ["#cani", "#gatti", "#shorts"]
+footer = """Consigli generali: per sintomi o dubbi sulla salute del tuo animale chiedi sempre al veterinario.
+Elikin: crescere cani e gatti felici."""
+youtube_integration = ""
+instagram_integration = ""
+youtube_mode = "postiz"
+
+[channels.elikin-en]
+display_name = "Elikin"
+language = "English"
+voice = "en-US-AvaNeural-Female"
+preset_dir = "channels/elikin-en"
+days = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+times = ["16:00"]             # 10:00 US Eastern
+accent = "#F2A541"
+text_color = "#1B1B1B"
+base_tags = ["dog tips", "cat tips", "pet care", "puppy training", "elikin"]
+hashtags = ["#dogs", "#cats", "#shorts"]
+footer = """General pet-care information, not veterinary advice. Ask your vet about symptoms.
+Elikin: raising happy dogs and cats."""
+youtube_integration = ""
+instagram_integration = ""
+youtube_mode = "postiz"
+
+[channels.money-en]
+display_name = "Money channel"   # name chosen in the channel identity thread
+language = "English"
+voice = "en-US-AndrewNeural-Male"
+preset_dir = "channels/money-en"
+days = ["tue", "thu", "sat"]
+times = ["15:00"]
+accent = "#1E88E5"
+text_color = "#FFFFFF"
+base_tags = ["personal finance", "save money", "budgeting", "money tips"]
+hashtags = ["#money", "#personalfinance", "#shorts"]
+footer = """Education only, not financial advice."""
+youtube_integration = ""
+instagram_integration = ""
+youtube_mode = "postiz"
